@@ -11,7 +11,7 @@ The Bytedance Seedance Pro 1.0 API has been successfully integrated with full as
 
 ### Environment Variables
 ```env
-SEEDANCE_API_KEY=ad95579a-132a-4e8e-8215-07b645a27796
+SEEDANCE_API_KEY=<your-byteplus-ark-api-key>
 SEEDANCE_API_BASE=https://ark.ap-southeast.bytepluses.com/api/v3/contents/generations/tasks
 ```
 
